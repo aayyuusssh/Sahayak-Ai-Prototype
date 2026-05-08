@@ -380,55 +380,7 @@ We have a clear vision to evolve Sahayak from a prototype to a medical-grade pro
 
 > *"Our ultimate goal is to make Sahayak invisible—technology that helps you live, without getting in the way."*
 ---
-## ⚔️ Meet Team Percevia
-
-<div align="center">
-<table>
-  <tr>
-    <td align="center" width="25%">
-      <img src="https://drive.google.com/uc?export=view&id=1q4xFtwDH4_JFJRPE7y1GKGvY0MAXakMZ" width="100px" alt="Team Member" />
-<br />
-      <b>Tanish Aggarwal</b><br>
-      <a href="https://www.linkedin.com/in/tanishaggarwal06/">
-        <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-      </a><br />
-      👑 <i>Team Lead</i><br />
-      Hardware & Edge Privacy
-    </td>
-    <td align="center" width="25%">
-      <img src="https://drive.google.com/uc?export=view&id=1Rbq5oylXP8-XMWBSGRM_XEhHQ2-Wvu15" width="100px" alt="Team Member" />
-<br />
-      <b>Palak Gupta</b><br>
-      <a href="https://www.linkedin.com/in/palak-gupta-557504384/">
-        <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-      </a><br />
-      🧠 <i>Memory Architect</i><br />
-      Episodic Memory & Agents
-    </td>
-    <td align="center" width="25%">
-      <img src="https://drive.google.com/uc?export=view&id=1Ej0vTnV0642rw0gbuI8uXaVK5UhXRf8v" width="100px" alt="Team Member" />
-<br />
-      <b>Srishti Jain</b><br>
-      <a href="https://www.linkedin.com/in/srishti-jain-193aa3281/">
-        <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-      </a><br />
-      🗣️ <i>Voice Engineer</i><br />
-      NLP & Accessibility
-    </td>
-    <td align="center" width="25%">
-      <img src="https://drive.google.com/uc?export=view&id=198uqapZ9weDS0HqTCQpTF2tX4nEoPclQ" width="100px" alt="Profile Image" /><br />
-      <b>Anshuman Dutta</b><br>
-      <a href="https://www.linkedin.com/in/anshuman-dutta-b62b37339/">
-        <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-      </a><br />
-      👁️ <i>Vision Lead</i><br />
-      Computer Vision (YOLO/CLIP)
-    </td>
-  </tr>
-</table>
-
-**College:** Vivekananda Institute of Professional Studies (VIPS), Delhi 🏛️
-</div>
+## ⚔️ Meet Team BB
 
 ---
 
@@ -437,13 +389,6 @@ We have a clear vision to evolve Sahayak from a prototype to a medical-grade pro
 
   <h3>🌟 If you find Sahayak interesting, please give it a Star! 🌟</h3>
   
-  <p><i>"Preserving memories, one line of code at a time."</i></p>
-  <br />
-  <p>
-    Made with ❤️ & ☕ by <b>Team Percevia</b><br>
-    <b>Devcation Hack 'N' Solve</b>
-  </p>
-</div>
-
+  
 ## Development Workflow
 All features are developed using feature branches and merged via Pull Requests.
